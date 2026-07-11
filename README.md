@@ -1,2 +1,2 @@
-# Calculadora-en-c-primera-vez-programando-en-c-
+First cpp Calculator
 My first C++ project: Calculator
