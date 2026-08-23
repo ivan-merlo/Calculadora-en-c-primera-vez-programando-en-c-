@@ -4,7 +4,7 @@ A practical C++ project showcasing the step-by-step evolution from a monolithic 
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This repository demonstrates fundamental software engineering principles in C++, focusing on refactoring, memory management, and code readability.
 
@@ -13,7 +13,7 @@ This repository demonstrates fundamental software engineering principles in C++,
 
 ---
 
-## 🚀 Key Technical Features (v2)
+##  Key Technical Features (v2)
 
 * **Modular Architecture:** Functional decomposition separating user interface, input capture, and math operations (`sumar`, `restar`, `multiplicar`, `dividir`).
 * **Pass-by-Reference (`double &`):** Used in `pedirnumeros()` to modify variables directly across scopes without unnecessary memory copies.
@@ -23,7 +23,7 @@ This repository demonstrates fundamental software engineering principles in C++,
 
 ---
 
-## 🛠️ Tech Stack & Requirements
+##  Tech Stack & Requirements
 
 * **Language:** C++ (C++11 or higher)
 * **Compiler:** MinGW / GCC / MSVC
@@ -31,7 +31,7 @@ This repository demonstrates fundamental software engineering principles in C++,
 
 ---
 
-## 💻 How to Compile and Run
+##  How to Compile and Run
 
 Clone the repository and compile using any standard C++ compiler:
 
